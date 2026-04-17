@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy – eGateway VIT Chennai Library</title>
+    <style>
+        body {
+            max-width: 720px;
+            margin: 40px auto;
+            padding: 0 20px;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        h1 {
+            color: #1e3a8a;
+            font-size: 1.6rem;
+        }
+
+        h2 {
+            color: #1e3a8a;
+            font-size: 1.15rem;
+            margin-top: 28px;
+        }
+
+        p,
+        li {
+            font-size: 0.95rem;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        .updated {
+            color: #666;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: April 17, 2026</p>
+    <p><strong>eGateway VIT Chennai Library</strong> is a browser extension developed to help VIT Chennai users access
+        subscribed academic resources through the institutional eGateway proxy.</p>
+
+    <h2>Single Purpose</h2>
+    <p>This extension has one purpose: detect supported academic websites and route access through
+        <code>egateway.chennai.vit.ac.in</code> so eligible users can use institutional subscriptions.
+    </p>
+
+    <h2>Data We Collect and Process</h2>
+    <ul>
+        <li><strong>VIT Registration Number or Faculty ID</strong> - collected during onboarding for institutional
+            verification.</li>
+        <li><strong>Authentication/session cookies for eGateway</strong> - read and managed only to determine login
+            state, keep the session active while the browser is open, and clear stale sessions.</li>
+        <li><strong>Extension state data</strong> - redirect toggle, onboarding completion, login window metadata, and
+            session markers stored using Chrome storage APIs.</li>
+    </ul>
+
+    <h2>How We Use Data</h2>
+    <ul>
+        <li>To verify institutional eligibility (VIT ID/FID onboarding flow).</li>
+        <li>To provide proxy redirection for supported domains.</li>
+        <li>To maintain and validate authenticated eGateway sessions.</li>
+        <li>To notify users when re-authentication is required.</li>
+    </ul>
+
+    <h2>Data Sharing and Third Parties</h2>
+    <ul>
+        <li>The onboarding ID is sent to a VIT Chennai-managed logging endpoint hosted on Google Apps Script for
+            institutional record keeping.</li>
+        <li>We do not sell personal data.</li>
+        <li>We do not use or transfer user data for advertising, profiling, creditworthiness, or lending purposes.</li>
+    </ul>
+
+    <h2>Data We Do Not Collect</h2>
+    <ul>
+        <li>Passwords or login credentials.</li>
+        <li>Health, financial, or payment information.</li>
+        <li>User messages, keystroke logging, or unrelated website content.</li>
+        <li>Location data.</li>
+    </ul>
+
+    <h2>Storage and Retention</h2>
+    <ul>
+        <li><code>storage.local</code> is used for onboarding and extension settings and remains until removed by the
+            user, extension reset, or uninstall.</li>
+        <li><code>storage.session</code> is used for runtime session state and is cleared when the browser session ends.</li>
+        <li>Session cookies are controlled by browser cookie rules and may be removed by logout, extension logic,
+            browser settings, or browser closure behavior.</li>
+    </ul>
+
+    <h2>Chrome Permissions and Why They Are Needed</h2>
+    <ul>
+        <li><strong>storage</strong> - save extension preferences and onboarding/session markers.</li>
+        <li><strong>webNavigation</strong> - detect navigation events for supported domains and login/logout flows.</li>
+        <li><strong>tabs</strong> - open onboarding/login pages and redirect tabs to proxy URLs.</li>
+        <li><strong>alarms</strong> - run periodic keepalive/session checks.</li>
+        <li><strong>cookies</strong> - check and clear eGateway authentication cookies.</li>
+        <li><strong>notifications</strong> - show re-login/session-expiry prompts.</li>
+        <li><strong>host permissions</strong> - limited to eGateway and supported academic domains for proxy routing.</li>
+    </ul>
+
+    <h2>Remote Code</h2>
+    <p>This extension does not execute remote code. All extension JavaScript is packaged with the extension.</p>
+
+    <h2>Your Choices</h2>
+    <ul>
+        <li>You can uninstall the extension at any time to remove local extension data.</li>
+        <li>You can clear browser cookies and site data using browser settings.</li>
+        <li>You can contact us to request correction or deletion of institutional onboarding records.</li>
+    </ul>
+
+    <h2>Policy Updates</h2>
+    <p>We may update this policy when extension behavior changes. The latest version is published with the extension
+        listing.</p>
+
+    <h2>Contact</h2>
+    <p>For privacy questions or data requests, contact VIT Chennai Library at
+        <a href="mailto:library.chennai@vit.ac.in">library.chennai@vit.ac.in</a>.
+    </p>
+</body>
+
+</html>
